@@ -1,5 +1,5 @@
 Welcome to the mercadopago wiki!
 
-* Config
+* Configuration
 * Payment Methods
 * Payment
