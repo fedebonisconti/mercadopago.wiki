@@ -1,6 +1,6 @@
-Available methods:
+# Available methods:
 
-* get: 
+##### get: 
 ```ruby
 mp.payment_methods(:get)
 ```
