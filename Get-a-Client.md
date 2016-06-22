@@ -4,7 +4,7 @@ To get a Mercadopago client instance with configured keys:
 Mercadopago.client
 ```
 
-To get a Client with another keys than keys setted on [Configuration](https://github.com/fedebonisconti/mercadopago/wiki/Configuration) section:
+To get a Client with another keys than the keys setted on the [Configuration](https://github.com/fedebonisconti/mercadopago/wiki/Configuration) section:
 
 ```ruby
 opts = {}
