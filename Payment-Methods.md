@@ -1,3 +1,3 @@
 Available methods:
 
-  * get (list all the available payment methods)
+  * get: `mp.payment_methods(:get)`
