@@ -1,4 +1,4 @@
-# Available methods:
+## Available methods:
 
 ##### get: 
 ```ruby
