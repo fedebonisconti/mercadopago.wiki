@@ -5,3 +5,4 @@ Welcome to the mercadopago wiki!
 * [Basic Usage](https://github.com/fedebonisconti/mercadopago/wiki/Basic-Usage)
 * [Payment Methods](https://github.com/fedebonisconti/mercadopago/wiki/Payment-Methods)
 * [Payment](https://github.com/fedebonisconti/mercadopago/wiki/Payment)
+* [Response](https://github.com/fedebonisconti/mercadopago/wiki/Response)
