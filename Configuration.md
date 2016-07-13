@@ -14,7 +14,7 @@ Mercadopago.configure do |config|
 end
 ```
 
-Also, if you are using Rails 4+. They can be set using the [_secrets.yml_](http://guides.rubyonrails.org/4_1_release_notes.html#config-secrets-yml) file.
+Also, if you are using Rails 4+. They can be set through the [_secrets.yml_](http://guides.rubyonrails.org/4_1_release_notes.html#config-secrets-yml) file.
 
 ```ruby
 development:
