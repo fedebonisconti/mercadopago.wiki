@@ -1,10 +1,10 @@
 ## Available methods:
 
-* [GET](#GET)
-* [CREATE](#CREATE)
-* [REFUND](#REFUND)
-* [CANCEL](#CANCEL)
-* [SEARCH](#SEARCH)
+* [GET](#get)
+* [CREATE](#create)
+* [REFUND](#refund)
+* [CANCEL](#cancel)
+* [SEARCH](#search)
 
 
 ### GET
